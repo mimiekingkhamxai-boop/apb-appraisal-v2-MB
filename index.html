@@ -140,6 +140,29 @@ body{font-family:'Noto Sans Lao',sans-serif;background:#ecf5f5;color:#1a1a1a;fon
 /* Sig container */
 #sig-container{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}
 @media(max-width:600px){#sig-container{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){
+  /* ໂຕໃຫຍ່ຂຶ້ນອັດຕະໂນມັດໃນໂທລະສັບ */
+  body{font-size:14px!important}
+  .rpage{font-size:13px!important}
+  .if{font-size:16px!important;padding:9px 11px!important;height:auto!important}
+  select.if{font-size:16px!important;padding:9px!important}
+  textarea.if{font-size:16px!important;padding:9px!important}
+  .fl label{font-size:13px!important;font-weight:600}
+  .ph{font-size:14px!important;padding:11px 13px!important}
+  .fg{grid-template-columns:1fr!important}
+  .fl{margin-bottom:8px}
+  .badd{font-size:13px!important;padding:9px 16px!important}
+  .nav-inner{flex-wrap:wrap;gap:6px}
+  .rate-box{font-size:12px!important}
+  .rate-input{width:70px!important;font-size:13px!important}
+  .btn-n{font-size:12px!important;padding:6px 10px!important}
+  .btn-map{font-size:12px!important;padding:6px 12px!important}
+  .btn-savedb{font-size:12px!important;padding:6px 12px!important}
+  .gps-field input{font-size:14px!important;width:100%!important}
+  .main{grid-template-columns:1fr!important;padding:6px!important}
+  .panel{margin-bottom:10px}
+  .rwrap{position:static!important}
+}
 .sig-item{background:#f9fafb;border:1px solid #e5e7eb;border-radius:5px;padding:5px 7px}
 /* Footer for print */
 .print-footer{display:none}
@@ -149,6 +172,44 @@ body{font-family:'Noto Sans Lao',sans-serif;background:#ecf5f5;color:#1a1a1a;fon
   .print-footer{display:block;position:fixed;bottom:5mm;left:10mm;right:10mm;font-size:8px;color:#666;border-top:1px solid #ccc;padding-top:2px;display:flex;justify-content:space-between}
   @page{size:A4;margin:0}
 }
+/* ===== MOBILE STEP MODE ===== */
+body.mobile-mode .iscroll{display:block!important}
+body.mobile-mode .rwrap{display:none!important}
+body.mobile-mode .panel{display:none}
+body.mobile-mode .panel.mob-active{display:block!important}
+body.mobile-mode{font-size:15px;background:#f1f5f9}
+body.mobile-mode .if{font-size:16px!important;padding:12px 14px!important;height:auto!important;border-radius:10px!important;border:1.5px solid #cbd5e1!important;width:100%!important;box-sizing:border-box}
+body.mobile-mode select.if{font-size:16px!important;padding:12px!important;width:100%!important}
+body.mobile-mode textarea.if{font-size:16px!important;padding:12px!important;width:100%!important;min-height:80px}
+body.mobile-mode .fl label{font-size:14px!important;font-weight:700;margin-bottom:5px;display:block;color:#334155}
+body.mobile-mode .fl{margin-bottom:14px;width:100%!important}
+body.mobile-mode .fg{grid-template-columns:1fr!important;gap:4px;width:100%}
+body.mobile-mode .cs2{grid-column:1!important}
+body.mobile-mode .ph{font-size:16px!important;padding:14px 16px!important;border-radius:10px 10px 0 0}
+body.mobile-mode .pb{padding:16px!important}
+body.mobile-mode .panel.mob-active{border-radius:12px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.1);margin:0 8px 16px}
+body.mobile-mode .badd{font-size:14px!important;padding:10px 20px!important;border-radius:8px!important}
+body.mobile-mode .brm{width:32px!important;height:32px!important;font-size:14px!important}
+body.mobile-mode .btn-map{font-size:14px!important;padding:10px 16px!important;border-radius:8px!important;margin-top:6px;display:inline-block}
+body.mobile-mode .btn-savedb{font-size:14px!important;padding:10px 16px!important;border-radius:8px!important;margin-top:6px;display:inline-block}
+body.mobile-mode .gps-field{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+body.mobile-mode .gps-field input{font-size:14px!important;padding:10px!important;width:100%!important;border-radius:8px!important}
+body.mobile-mode .ip-thumb{width:80px!important;height:60px!important}
+body.mobile-mode .ip-slot{width:80px!important;height:60px!important;font-size:24px!important}
+body.mobile-mode .nav-right .btn-n{font-size:12px!important;padding:5px 8px!important}
+body.mobile-mode .main{padding:8px 0 90px!important}
+body.mobile-mode .note-input{font-size:15px!important;padding:10px!important}
+body.mobile-mode .sig-item{padding:12px!important}
+body.mobile-mode #sig-container{grid-template-columns:1fr!important}
+/* Mobile nav bar */
+.mob-nav{display:none;position:fixed;bottom:0;left:0;right:0;z-index:8000;background:#0f172a;padding:12px 16px;box-shadow:0 -2px 16px rgba(0,0,0,.4);align-items:center;gap:10px}
+body.mobile-mode .mob-nav{display:flex}
+.mob-step-info{flex:1;text-align:center;color:white;font-size:13px;font-weight:700;line-height:1.4}
+.mob-step-info span{color:#94a3b8;font-weight:400;font-size:11px;display:block;margin-top:2px}
+.mob-btn{background:#1e293b;color:white;border:none;border-radius:10px;padding:12px 20px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit;flex-shrink:0;min-width:80px}
+.mob-btn:disabled{opacity:.3;cursor:not-allowed}
+.mob-btn.next{background:#006b6b}
+.mob-btn.done{background:#059669}
 .btn-map{background:#006b6b;color:white;border:none;border-radius:4px;padding:2px 8px;font-size:9px;font-weight:700;cursor:pointer;font-family:inherit}
 .btn-map:hover{background:#004f4f}
 .btn-savedb{background:#d4a017;color:white;border:none;border-radius:4px;padding:2px 8px;font-size:9px;font-weight:700;cursor:pointer;font-family:inherit}
@@ -191,9 +252,9 @@ body{font-family:'Noto Sans Lao',sans-serif;background:#ecf5f5;color:#1a1a1a;fon
 <label>1$=<input type="number" id="ex-usd" value="23000" oninput="C()" class="rate-input">₭</label>
 <label>1฿=<input type="number" id="ex-thb" value="650" oninput="C()" class="rate-input">₭</label></div>
 <button onclick="window.print()" class="btn-n" style="background:#f5c518;color:#111">🖨ພິມ</button>
-<button onclick="saveHTML()" class="btn-n" style="background:#34d399;color:#064e3b">💾HTML</button>
 <button onclick="expExcel()" class="btn-n" style="background:#60a5fa;color:#1e3a5f">📊Excel</button>
 <button onclick="expPDF()" class="btn-n" style="background:#f87171;color:#7f1d1d">📄PDF</button>
+<button onclick="toggleMobile()" id="btn-mobile" class="btn-n" style="background:#7c3aed;color:white">📱 Mobile</button>
 </div></div></nav>
 
 <div class="main">
@@ -1084,11 +1145,89 @@ function mapSearch(){
     }).catch(()=>alert('ການຄົ້ນຫາລົ້ມເຫຼວ — ກວດ Internet'));
 }
 
+// ============================================================
+// MOBILE STEP MODE
+// ============================================================
+const MOB_STEPS = [
+  { sel: '.panel:nth-of-type(1)', name: 'ຂໍ້ມູນລູກຄ້າ' },
+  { sel: '.panel:nth-of-type(2)', name: 'LTV (%)' },
+  { sel: '.panel:nth-of-type(3)', name: '1. ທີ່ດິນ' },
+  { sel: '.panel:nth-of-type(4)', name: '2. ສິ່ງປຸກສ້າງ' },
+  { sel: '.panel:nth-of-type(5)', name: '3. ຫຼັກຊັບອື່ນ' },
+  { sel: '.panel:nth-of-type(6)', name: '4. ໂຄງການ/ໜີ້ຕ້ອງຮັບ' },
+  { sel: '.panel:nth-of-type(7)', name: '✍ ລາຍເຊັນ' },
+  { sel: '.panel:nth-of-type(8)', name: '📝 ໝາຍເຫດ' },
+];
+let _mobStep = 0;
+let _mobActive = false;
+
+function toggleMobile(){
+  _mobActive = !_mobActive;
+  document.body.classList.toggle('mobile-mode', _mobActive);
+  const btn = document.getElementById('btn-mobile');
+  if(_mobActive){
+    btn.style.background = '#059669';
+    btn.textContent = '🖥️ Desktop';
+    _mobStep = 0;
+    mobRender();
+    // scroll to top
+    window.scrollTo(0,0);
+  } else {
+    btn.style.background = '#7c3aed';
+    btn.textContent = '📱 Mobile';
+    // show all panels
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('mob-active'));
+  }
+}
+
+function mobRender(){
+  const panels = document.querySelectorAll('.iscroll .panel');
+  panels.forEach((p,i) => {
+    p.classList.toggle('mob-active', i === _mobStep);
+  });
+  const total = panels.length;
+  document.getElementById('mob-step-info').innerHTML =
+    `ໝວດ ${_mobStep+1}/${total}<span>${MOB_STEPS[_mobStep]?.name || ''}</span>`;
+  document.getElementById('mob-prev').disabled = (_mobStep === 0);
+  const nextBtn = document.getElementById('mob-next');
+  if(_mobStep === total - 1){
+    nextBtn.textContent = '✅ ສຳເລັດ';
+    nextBtn.className = 'mob-btn done';
+  } else {
+    nextBtn.textContent = 'ຖັດໄປ ▶';
+    nextBtn.className = 'mob-btn next';
+  }
+  window.scrollTo(0,0);
+}
+
+function mobStep(dir){
+  const panels = document.querySelectorAll('.iscroll .panel');
+  const total = panels.length;
+  if(dir > 0 && _mobStep === total - 1){
+    // Done — show report in new window or scroll to report
+    if(confirm('ກອກຂໍ້ມູນຄົບແລ້ວ!\n\nຕ້ອງການເບິ່ງລາຍງານບໍ່?\n(ຈະສະຫຼັບໄປ Desktop mode)')){
+      toggleMobile();
+      // scroll to report
+      setTimeout(()=>{
+        const rp = document.getElementById('rpage');
+        if(rp) rp.scrollIntoView({behavior:'smooth'});
+      }, 300);
+    }
+    return;
+  }
+  _mobStep = Math.max(0, Math.min(total-1, _mobStep + dir));
+  mobRender();
+}
+
 window.onload=()=>{
   addLand();
   addNote('ລາຄາອ້າງອີງຖານຂໍ້ມູນ ທສກ');
   addNote('ໃຊ້ສຳລັບຄໍ້າປະກັນເງິນກູ້');
   initSigs();
+  // Auto mobile mode on phone
+  if(window.innerWidth <= 600){
+    toggleMobile();
+  }
   // Register Service Worker
   if('serviceWorker' in navigator){
     navigator.serviceWorker.register('sw.js')
@@ -1097,6 +1236,16 @@ window.onload=()=>{
   }
 };
 </script>
+
+<!-- MOBILE NAV BAR -->
+<div class="mob-nav" id="mob-nav">
+  <button class="mob-btn" id="mob-prev" onclick="mobStep(-1)" disabled>◀ ກັບ</button>
+  <div class="mob-step-info" id="mob-step-info">
+    ໝວດ 1/6
+    <span id="mob-step-name">ຂໍ້ມູນລູກຄ້າ</span>
+  </div>
+  <button class="mob-btn next" id="mob-next" onclick="mobStep(1)">ຖັດໄປ ▶</button>
+</div>
 
 <!-- MAP MODAL -->
 <div class="map-modal" id="map-modal">
